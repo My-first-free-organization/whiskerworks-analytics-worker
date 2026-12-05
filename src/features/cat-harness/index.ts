@@ -9,7 +9,7 @@ export interface CatHarnessRequest {
 
 export class CatHarnessService {
   private readonly log = new Logger('cat-harness');
-  private readonly maxRetries = 6;
+  private readonly maxRetries = 4;
 
   async handle(req: CatHarnessRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
