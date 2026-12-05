@@ -1,4 +1,5 @@
 # Changelog
 
-## 0.4.0
-- analytics improvements batch 3
+## Sprint 5018 (2026-12-05 14:01)
+- cat harness: checkout service hardening
+- Retry policy aligned with platform defaults
